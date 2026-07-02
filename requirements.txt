@@ -1,0 +1,12 @@
+streamlit
+opencv-python
+pillow
+gTTS
+openai
+transformers<5
+torch
+moviepy
+pydub
+requests
+numpy
+imageio-ffmpeg

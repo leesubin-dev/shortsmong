@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets
+.env
+*.env
+.streamlit/secrets.toml
+secrets.toml
+
+# Generated outputs
+output/
+input_media/
+temp/
+tmp/
+frames/
+audio/
+final/
+
+# User media, generated videos, and voice samples
+*.mp4
+*.mov
+*.MOV
+*.m4v
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+
+# Archives and model weights
+*.zip
+*.tar
+*.tar.gz
+*.pth
+*.pt
+*.onnx
+*.ckpt
+GPT-SoVITS/
+pretrained_models/
